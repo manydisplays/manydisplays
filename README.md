@@ -54,7 +54,9 @@ usual time, and the veil never stays longer than 10 s.
 ## Requirements and permissions
 
 - macOS 13 Ventura or later, Apple Silicon or Intel.
-- **Accessibility** permission (System Settings → Privacy & Security → Accessibility). On first
+- **Accessibility** permission (System Settings → Privacy & Security → Accessibility). Since
+  macOS 27.3 it is under System Settings → Privacy & Security → **System & App Protection
+  Override** instead; add the app there with the + button if it is not listed. On first
   launch a welcome window explains why before macOS asks; granting it takes effect without a
   restart. Without it, positions are still saved but windows cannot be moved: the menu shows
   "Accessibility permission needed" and a "Grant Accessibility Permission…" item, also if the
